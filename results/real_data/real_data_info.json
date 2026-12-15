@@ -1,0 +1,40 @@
+{
+ "sites": 20,
+ "interpolated_share_pct": 0.2361111111111111,
+ "seq": [
+  9220,
+  1780,
+  1780
+ ],
+ "info": {
+  "Stacked LSTM (proposed)_seed42": {
+   "train_s": 67.9,
+   "epochs": 28
+  },
+  "Stacked LSTM (proposed)_seed43": {
+   "train_s": 60.9,
+   "epochs": 25
+  },
+  "Stacked LSTM (proposed)_seed44": {
+   "train_s": 63.3,
+   "epochs": 26
+  },
+  "GRU_seed42": {
+   "train_s": 59.7,
+   "epochs": 23
+  },
+  "GRU_seed43": {
+   "train_s": 34.9,
+   "epochs": 13
+  },
+  "GRU_seed44": {
+   "train_s": 55.5,
+   "epochs": 18
+  }
+ },
+ "lstm_minus_gru_MAE_seed42": {
+  "est": -12.146408974939387,
+  "lo": -26.03707783429192,
+  "hi": 0.10403739013432697
+ }
+}

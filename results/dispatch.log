@@ -1,0 +1,104 @@
+                             fuel_L  unmet_pct  ...   cost_inr   co2_kg
+config                                          ...                    
+B1 persistence+TAFOA rule    201.02       6.99  ...   88565.05   538.73
+B2 static threshold          226.59       7.18  ...   90034.81   607.25
+B3 rule-based (criticality)  226.77       6.24  ...   91140.39   607.75
+B4 forecast-only priority    205.26       6.77  ...   88989.07   550.10
+Oracle forecast (reference)  202.89       6.94  ...   88751.74   543.74
+TAFOA (LSTM)                 202.40       6.95  ...   88702.72   542.42
+Unrestricted DG (reference)  455.37       0.00  ...  114000.23  1220.40
+
+[7 rows x 6 columns]
+                             vs     metric   mean_diff       ci_lo       ci_hi     p_t  p_wilcoxon
+0     B1 persistence+TAFOA rule     fuel_L      1.3767      0.5234      2.1817  0.0034      0.0020
+1     B1 persistence+TAFOA rule  unmet_pct     -0.0357     -0.0626     -0.0078  0.0188      0.0099
+2     B1 persistence+TAFOA rule   cost_inr    137.6677     52.3419    218.1728  0.0034      0.0020
+3           B2 static threshold     fuel_L    -24.1907    -25.3237    -23.1169  0.0000      0.0000
+4           B2 static threshold  unmet_pct     -0.2300     -0.2787     -0.1829  0.0000      0.0000
+5           B2 static threshold   cost_inr  -1332.0851  -1449.6994  -1218.6773  0.0000      0.0000
+6   B3 rule-based (criticality)     fuel_L    -24.3766    -25.4903    -23.3264  0.0000      0.0000
+7   B3 rule-based (criticality)  unmet_pct      0.7097      0.6663      0.7534  0.0000      0.0000
+8   B3 rule-based (criticality)   cost_inr  -2437.6645  -2549.0264  -2332.6388  0.0000      0.0000
+9     B4 forecast-only priority     fuel_L     -2.8635     -3.4920     -2.2483  0.0000      0.0000
+10    B4 forecast-only priority  unmet_pct      0.1815      0.1449      0.2179  0.0000      0.0000
+11    B4 forecast-only priority   cost_inr   -286.3482   -349.2011   -224.8333  0.0000      0.0000
+12  Oracle forecast (reference)     fuel_L     -0.4902     -1.1079      0.1302  0.1316      0.1519
+13  Oracle forecast (reference)  unmet_pct      0.0133     -0.0046      0.0301  0.1644      0.0841
+14  Oracle forecast (reference)   cost_inr    -49.0199   -110.7916     13.0214  0.1316      0.1519
+15  Unrestricted DG (reference)     fuel_L   -252.9751   -263.2913   -243.0662  0.0000      0.0000
+16  Unrestricted DG (reference)  unmet_pct      6.9544      6.6980      7.2290  0.0000      0.0000
+17  Unrestricted DG (reference)   cost_inr -25297.5124 -26329.1281 -24306.6185  0.0000      0.0000
+                                                    fuel_L  ...   co2_kg
+config                                                      ...         
+Battery physically unavailable                      203.67  ...   545.83
+Battery-unaware controller (battery physically ...   41.92  ...   112.34
+Full TAFOA                                          202.40  ...   542.42
+Without LSTM (7-day mean forecast)                  197.97  ...   530.55
+Without LSTM (persistence forecast)                 201.02  ...   538.73
+Without criticality beta                            202.23  ...   541.98
+Without fuel constraint                             453.47  ...  1215.31
+
+[7 rows x 6 columns]
+                fuel_L  unmet_pct  unmet_beta_pct  dg_hours  cost_inr  co2_kg
+config                                                                       
+gru             203.41       6.93            6.79    330.60  88803.57  545.13
+gru_cnn         202.47       6.95            6.82    329.03  88709.60  542.61
+lstm            202.40       6.95            6.82    329.03  88702.72  542.42
+lstm_cnn        202.19       6.96            6.83    328.63  88681.93  541.87
+oracle          202.89       6.94            6.80    329.07  88751.74  543.74
+persistence     201.02       6.99            6.86    326.70  88565.05  538.73
+seasonal_mean7  197.97       7.07            6.95    321.27  88259.60  530.55
+       fuel_L  unmet_pct  unmet_beta_pct  dg_hours  cost_inr  co2_kg
+alpha                                                               
+0.10   202.47       6.95            6.81    329.17  88709.92  542.62
+0.25   202.37       6.96            6.82    329.00  88700.28  542.36
+0.50   202.40       6.95            6.82    329.03  88702.72  542.42
+1.00   202.51       6.95            6.82    329.00  88714.26  542.73
+1.50   202.32       6.96            6.82    328.57  88695.08  542.22
+2.00   202.28       6.96            6.82    328.47  88690.55  542.10
+                                                      fuel_L  unmet_pct   cost_inr
+scenario                 config                                                   
+DG x0.75                 B1 persistence+TAFOA rule    174.52       6.83   85915.62
+                         B2 static threshold          196.34       7.10   87020.93
+                         B3 rule-based (criticality)  196.51       6.12   88115.47
+                         TAFOA (LSTM)                 175.58       6.81   86021.69
+DG x1.5                  B1 persistence+TAFOA rule    240.76       6.87   92540.41
+                         B2 static threshold          271.53       7.00   94540.32
+                         B3 rule-based (criticality)  271.68       6.15   95632.31
+                         TAFOA (LSTM)                 242.04       6.85   92667.77
+battery x0.5             B1 persistence+TAFOA rule    314.69      10.36   92307.08
+                         B2 static threshold          351.36       9.60   95569.11
+                         B3 rule-based (criticality)  351.52       9.32   95989.94
+                         TAFOA (LSTM)                 316.10      10.31   92447.61
+battery x2               B1 persistence+TAFOA rule     94.79       3.65   85752.37
+                         B2 static threshold          111.70       4.90   86086.11
+                         B3 rule-based (criticality)  111.78       3.14   87450.82
+                         TAFOA (LSTM)                  96.83       3.59   85955.74
+fuel budget 30%          B1 persistence+TAFOA rule    116.66       9.04   80130.29
+                         B2 static threshold          132.74       9.57   80661.45
+                         B3 rule-based (criticality)  132.83       8.56   81746.72
+                         TAFOA (LSTM)                 118.02       9.00   80266.34
+fuel budget 70%          B1 persistence+TAFOA rule    275.97       4.68   96061.39
+                         B2 static threshold          310.47       4.52   98434.10
+                         B3 rule-based (criticality)  310.61       3.69   99525.47
+                         TAFOA (LSTM)                 277.49       4.63   96213.40
+grid moderate            B1 persistence+TAFOA rule    196.76       6.84   88140.20
+                         B2 static threshold          221.54       7.06   89541.49
+                         B3 rule-based (criticality)  221.74       6.13   90638.28
+                         TAFOA (LSTM)                 197.70       6.82   88234.17
+grid reliable            B1 persistence+TAFOA rule     10.33       0.73   71435.93
+                         B2 static threshold           17.03       0.65   71969.20
+                         B3 rule-based (criticality)   17.17       0.55   72120.08
+                         TAFOA (LSTM)                  10.34       0.73   71437.65
+grid severe              B1 persistence+TAFOA rule    570.47      19.14  112219.98
+                         B2 static threshold          635.28      18.53  117309.19
+                         B3 rule-based (criticality)  635.47      17.33  118720.50
+                         TAFOA (LSTM)                 573.76      19.04  112549.35
+high traffic (load x1.3) B1 persistence+TAFOA rule    225.86       7.52   94934.99
+                         B2 static threshold          254.73       7.57   96768.57
+                         B3 rule-based (criticality)  254.78       6.72   97827.27
+                         TAFOA (LSTM)                 227.27       7.47   95075.70
+low traffic (load x0.7)  B1 persistence+TAFOA rule    167.52       6.12   80844.37
+                         B2 static threshold          188.29       6.54   81800.73
+                         B3 rule-based (criticality)  188.45       5.49   82937.94
+                         TAFOA (LSTM)                 167.76       6.12   80868.85

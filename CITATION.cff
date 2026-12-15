@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper and this repository."
+title: "TAFOA: Traffic-Aware Fuel Optimization Algorithm for Diesel-Backed Telecom Sites Using LSTM Demand Forecasting (code, data and results)"
+type: software
+authors:
+  - family-names: Singh
+    given-names: Harjot
+    affiliation: "Amity University Haryana, Gurugram, India"
+    email: "[INSERT E-MAIL]"
+    orcid: "https://orcid.org/[INSERT ORCID]"
+  - family-names: Punetha
+    given-names: Nirmal
+    affiliation: "Amity University Haryana, Gurugram, India"
+  - family-names: Garg
+    given-names: Pertik
+    affiliation: "Swami Vivekanand Institute of Engineering & Technology, Rajpura, Punjab, India"
+license: MIT
+repository-code: "[INSERT REPOSITORY URL]"
+keywords: [LSTM, traffic forecasting, telecom towers, diesel generator, fuel optimization]
+version: "1.0.0"
+date-released: "2026-12-15"

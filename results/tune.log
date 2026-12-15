@@ -1,0 +1,13 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796099920.538136     620 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796099921.711312     620 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+sequences train/val/test 23050 5400 4450
+pso {'units': 72, 'dropout': 0.06958119298239251, 'lr': 0.005145699925689424, 'search_s': 142.65321469306946, 'evals': 11}
+pso MAE 126.98302113949478
+ga {'units': 70, 'dropout': 0.16046901154411236, 'lr': 0.006332625090665659, 'search_s': 88.71868562698364, 'evals': 6}
+ga MAE 130.3821693575665
+abc {'units': 52, 'dropout': 0.1483192096930325, 'lr': 0.01, 'search_s': 110.39883017539978, 'evals': 8}
+abc MAE 128.96516299574986
+mopso {'units': 42, 'dropout': 0.17084899708525678, 'lr': 0.01, 'search_s': 90.4364218711853, 'evals': 8}
+mopso MAE 128.4943058367282

@@ -1,0 +1,13 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795741219.431533     334 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795741221.357308     334 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+sequences train/val/test 23050 5400 4450
+lstm {'train_s': 264.906494140625, 'epochs': 36, 'val_mse': 0.10780179500579834, 'infer_s_all': 0.5827412605285645, 'infer_ms_per_site': 0.13095309225361, 'params': 31620}
+gru {'train_s': 150.97926473617554, 'epochs': 20, 'val_mse': 0.11459597200155258, 'infer_s_all': 0.8657803535461426, 'infer_ms_per_site': 0.1945573828193579, 'params': 24270}
+lstm_cnn {'train_s': 32.605342864990234, 'epochs': 8, 'val_mse': 0.12232931703329086, 'infer_s_all': 0.6756432056427002, 'infer_ms_per_site': 0.15182993385229218, 'params': 17748}
+gru_cnn {'train_s': 79.05477786064148, 'epochs': 18, 'val_mse': 0.11432134360074997, 'infer_s_all': 0.37858128547668457, 'infer_ms_per_site': 0.08507444617453586, 'params': 13748}
+PSO iter 0 0.11082970350980759 [77.91648388  0.17555138 -2.28280416]
+PSO iter 1 0.10780413448810577 [85.61323194  0.25799018 -2.05993982]
+PSO iter 2 0.10780413448810577 [85.61323194  0.25799018 -2.05993982]
+pso_lstm {'train_s': 139.33955478668213, 'search_s': 2382.7996785640717, 'epochs': 16, 'val_mse': 0.10780413448810577, 'units': 86, 'dropout': 0.257990180395607, 'lr': 0.008710842844083574, 'params': 91524}

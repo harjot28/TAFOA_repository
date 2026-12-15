@@ -1,0 +1,15 @@
+{
+  "title": "TAFOA: Traffic-Aware Fuel Optimization Algorithm for Diesel-Backed Telecom Sites Using LSTM Demand Forecasting (code, data and results)",
+  "upload_type": "software",
+  "description": "Code, synthetic data, saved results and figures that regenerate every table and figure of the manuscript, plus the script for the forecaster validation on the open Slovak base-station data set (Zenodo 10.5281/zenodo.17815388).",
+  "creators": [
+    {"name": "Singh, Harjot", "affiliation": "Amity University Haryana, Gurugram, India"},
+    {"name": "Punetha, Nirmal", "affiliation": "Amity University Haryana, Gurugram, India"},
+    {"name": "Garg, Pertik", "affiliation": "Swami Vivekanand Institute of Engineering & Technology, Rajpura, Punjab, India"}
+  ],
+  "license": "MIT",
+  "keywords": ["LSTM", "traffic forecasting", "telecom", "diesel generator", "fuel optimization"],
+  "related_identifiers": [
+    {"identifier": "10.5281/zenodo.17815388", "relation": "isDerivedFrom", "scheme": "doi"}
+  ]
+}

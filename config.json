@@ -1,0 +1,9 @@
+{"seed":42,"sites":50,"hours":720,"window_h":24,"horizon_h":20,
+ "split_hours":{"train":[0,503],"validation":[504,611],"test":[612,719]},
+ "sequences":{"train":23050,"validation":5400,"test":4450},
+ "lstm":{"layers":[50,50],"dropout":0.2,"dense":20,"optimizer":"adam","lr":0.001,"loss":"mse","batch":64,"max_epochs":40,"early_stopping_patience":5},
+ "decision_cycles_start_hours":[612,632,652,672,692],"replicates":30,
+ "power_model":"P = P0 + Pdyn*min(1,T/Tcap), P0=0.58*Pmax, Pdyn=0.42*Pmax, Pmax~U(1.5,2.5) kW",
+ "fuel_curve":{"F0_L_per_h_per_kW":0.08415,"F1_L_per_kWh":0.246},"battery":{"eta":0.95,"soc_min":0.2,"capacity_kWh":"U(4,12)","power_limit":"C/2"},
+ "dg_kW":"U(2.5,4.5)","grid_feeder_kW":"U(2.5,4.0)","prices":{"fuel_INR_per_L":100,"grid_INR_per_kWh":8,"battery_INR_per_kWh_throughput":6},
+ "co2_kg_per_L":2.68,"reserve_gamma":0.10,"alpha":0.5,"budget_fraction_of_unrestricted_need":0.5}
